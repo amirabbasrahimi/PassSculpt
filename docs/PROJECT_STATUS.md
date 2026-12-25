@@ -22,3 +22,4 @@ Ubuntu 24.04.5, Python 3.11.9, Docker 29.10.2, Compose 5.8.1; approximately 5.6 
 - Image size reported by Docker: approximately 190 MB.
 - No real password was used in testing; no password was persisted or transmitted.
 - Git initialization/commit and public remote remain pending.
+- Dependency metadata checked: zxcvbn 4.5.0; package metadata identifies MIT license. Runtime dependency pinned exactly to 4.5.0.
