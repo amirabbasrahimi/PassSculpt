@@ -29,13 +29,14 @@ Ubuntu 24.04.5 LTS; Python 3.11.9; Docker 29.10.2; Docker Compose 5.8.1; approxi
 
 ## Git
 - Branch: main.
-- Initial commit: 0c97007.
-- Current HEAD: e8631c2.
-- Working tree: clean.
-- No remote configured; no push or hosted GitHub Actions run.
+- HEAD: 747a1258ca406c3000dbb099a3c651a503efc89a.
+- Working tree clean.
+- Public repository: https://github.com/amirabbasrahimi/PassSculpt
+- origin/main matched local HEAD at last verification.
+- GitHub Actions CI for main commit 747a125 completed successfully (run 51789785713).
 
 ## Constraints and limitations
 - zxcvbn is an estimator, not a password hashing/storage mechanism.
 - No breached-password lookup, web UI or password generation in M0.
 - No Windows validation or security audit claimed.
-- Public GitHub publication requires explicit owner confirmation.
+- Public GitHub repository created and initial history pushed with owner approval.
