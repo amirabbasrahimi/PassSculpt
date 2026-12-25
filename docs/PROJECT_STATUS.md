@@ -23,3 +23,8 @@ Ubuntu 24.04.5, Python 3.11.9, Docker 29.10.2, Compose 5.8.1; approximately 5.6 
 - No real password was used in testing; no password was persisted or transmitted.
 - Git initialization/commit and public remote remain pending.
 - Dependency metadata checked: zxcvbn 4.5.0; package metadata identifies MIT license. Runtime dependency pinned exactly to 4.5.0.
+
+## Docker optimization update — 2026-12-25
+- Replaced python:3.11-slim with python:3.11-alpine after verifying package compatibility.
+- Removed the Debian-specific useradd command; runtime uses numeric non-root UID/GID 10001.
+- Rebuilt both images and reran Compose smoke tests successfully.

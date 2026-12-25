@@ -10,3 +10,5 @@ Next exact actions:
 5. Confirm Git author email and create reviewed local commit. Do not publish a public remote without explicit confirmation.
 
 Verification update: zxcvbn 4.5.0 installed; Ruff passed; 4 tests passed; Docker build and stdin smoke test passed with a dummy value. No real password was used. Next: review dependency license/metadata, inspect Git diff, initialize local Git repository and create initial commit.
+
+Container optimization update: final Alpine images rebuilt and smoke-tested. MCPWatchtower image 84.2 MB; PassSculpt image 86.8 MB. Both use numeric non-root UID/GID 10001.
