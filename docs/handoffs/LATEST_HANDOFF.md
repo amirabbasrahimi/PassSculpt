@@ -1,16 +1,20 @@
 # Latest Handoff — PassSculpt
 
-Checkpoint: M0 files created; runtime verification pending.
+Checkpoint: M0 implemented and locally verified.
+
+Repository: PassSculpt
+Branch: main
+HEAD: e8631c2
+Working tree: clean
+Remote: none
+
+Verified: zxcvbn 4.5.0 installed and pinned; package metadata identifies MIT licensing; Ruff passed; 4 pytest tests passed; Alpine Docker build and Compose stdin smoke test passed using a dummy test-only value. Image size is 86.8 MB. No real password was used or transmitted.
+
+Current scope: local password guessability estimation with hidden prompt/stdin and human/JSON feedback. No persistence, telemetry, network lookup or breach API.
 
 Next exact actions:
-1. Create venv and install dev extras.
-2. Run ruff and pytest; inspect dependency metadata and license.
-3. Build the image; run interactively without placing a real password in shell history.
-4. Review diffs and disk usage.
-5. Confirm Git author email and create reviewed local commit. Do not publish a public remote without explicit confirmation.
-
-Verification update: zxcvbn 4.5.0 installed; Ruff passed; 4 tests passed; Docker build and stdin smoke test passed with a dummy value. No real password was used. Next: review dependency license/metadata, inspect Git diff, initialize local Git repository and create initial commit.
-
-Container optimization update: final Alpine images rebuilt and smoke-tested. MCPWatchtower image 84.2 MB; PassSculpt image 86.8 MB. Both use numeric non-root UID/GID 10001.
-
-Git update: branch main, latest HEAD 93b5bb5; working tree clean. Local tests: 4 passed. No remote configured or push performed.
+1. Improve explanation mapping for common passwords, repeats, sequences, keyboard walks and personal terms.
+2. Add Persian/English feedback catalog with localization tests.
+3. Align policy guidance with current NIST/OWASP recommendations; avoid arbitrary character-class composition rules.
+4. Consider opt-in HIBP k-anonymity breach screening only after a privacy review.
+5. Before GitHub publication, obtain owner confirmation to create a public repository and push local history.
