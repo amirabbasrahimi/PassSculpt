@@ -4,7 +4,7 @@ Checkpoint: M0 implemented and locally verified.
 
 Repository: PassSculpt
 Branch: main
-HEAD: 747a125
+HEAD: b26a1e5
 Working tree: clean
 Remote: https://github.com/amirabbasrahimi/PassSculpt (public; main pushed)
 
@@ -17,4 +17,4 @@ Next exact actions:
 2. Add Persian/English feedback catalog with localization tests.
 3. Align policy guidance with current NIST/OWASP recommendations; avoid arbitrary character-class composition rules.
 4. Consider opt-in HIBP k-anonymity breach screening only after a privacy review.
-5. Hosted GitHub Actions CI for 747a125 passed (run 51789785713). Continue with M1 work.
+5. Hosted GitHub Actions CI for source commit 747a125 passed (run 51789785713). Documentation-only commit b26a1e5 did not trigger a new run. Continue with M1 work.
